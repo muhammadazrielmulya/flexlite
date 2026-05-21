@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="sidebar">
+    <h2 class="sidebar-title">Flexlite</h2>
+    
+    <nav class="sidebar-menu">
+       <li><a href="#">Dashboard</a></li>
+       <li><a href="produk.html">Produk</a></li>   
+    </nav>
+
+   </div>
+    
+    <input class="search" type="search" id="searchInput" placeholder="Cari">
+     
+    <div class="container">
+
+     <header>
+        <h2></h2>
+     </header>
+     
+
+     <button class="btn-pop" onclick="bukaPop()">
+         Tambah
+     </button>
+
+     <div class="popup" id="popUp">
+        <div class="pop-content">
+            <span class="close" onclick="tutupPop()">
+                &times;
+            </span>
+
+            <h3>Tambah Produk</h3>
+             
+            <div class="scroll">
+            <input type="text" id="nama" placeholder="Nama Barang">
+            <input type="number" id="harga" placeholder="Harga">
+            <input type="number" id="jumlah" placeholder="Jumlah">
+            <select id="diskonType">
+                <option value="persen" >Persentase</option>
+                <option value="rupiah">Rupiah</option>
+            </select>
+            <input type="number" id="diskon" placeholder="Diskon">
+            </div>
+            
+            <p id="subTotal">Subtotal :</p>
+            <p id="disTotal">Diskon :</p>
+            <p id="grandTT">Grand Total:</p>
+
+            <button class="btn-simpan" onclick="tambahData()">
+                Simpan
+            </button>
+
+        </div>
+     </div>
+
+
+     <div class="popup" id="editPop">
+        <div class="pop-content">
+
+        <span class="close" onclick="tutupPop()">
+            &times;
+        </span>
+
+        <h3>Edit Produk</h3>
+
+        <input type="text" id="editNama" placeholder="Nama Barang">
+        <input type="number" id="editHarga" placeholder="Harga">
+        <input type="number" id="editJumlah" placeholder="Jumlah">
+
+        <select id="editDiskonType">
+            <option value="persen">Persentase</option>
+            <option value="rupiah">Rupiah</option>
+        </select>
+        
+        <input type="number" id="editDiskon" placeholder="Diskon">
+
+         <p id="subTotalEdit">Subtotal :</p>
+         <p id="disTotalEdit">Diskon :</p>
+         <p id="grandTotalEdit">Grand Total:</p>
+
+        <button class="btn-simpan" onclick="simpanEdit()">
+            Update
+        </button>
+
+        </div>
+    </div>
+
+     <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama Barang</th>
+                <th>Harga</th>
+                <th>Jumlah</th>
+                <th>Sebelum Diskon</th>
+                <th>Diskon</th>
+                <th>Sesudah Diskon</th>
+                <th>Total</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+     </table>
+
+     <h4 id="grandTotal">
+        Grand Total :
+     </h4>
+        
+
+    </div>
+
+    <script src="script.js"></script>
+    
+
+</body> 
+</html>
+

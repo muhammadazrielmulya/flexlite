@@ -1,0 +1,189 @@
+       .container {
+            margin-left: 230px;
+            max-width: 950px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            
+        }
+
+        .sidebar{
+        width: 220px;
+        height: 100vh;
+        background: white;
+        position: fixed;
+        top: 0;
+        left: 0;
+        padding-top: 20px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      }
+
+      .sidebar-title{
+        color: black;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+      .sidebar-menu a{
+       display: block;
+       color: rgb(0, 0, 0);
+       text-decoration: none;
+       padding: 15px 20px;
+       
+      }
+
+      .sidebar-menu a:hover{
+       background: #c9c9c9;
+       border-radius: 5px;
+
+      }
+
+      .popup{
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        justify-content: center;
+        align-items: center;
+        background: rgba(0,0,0,0.5);
+
+      }
+
+      .pop-content {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        width: 300px;
+        animation: muncul 0.3s ease;
+      }
+     .pop-content p {
+       font-size: 14px;
+       margin: 3px;
+      }
+
+
+
+      @keyframes muncul{
+      from{
+        transform: scale(0.7);
+        opacity: 0;
+      }
+      to{
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+    
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        box-sizing: border-box;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    input:hover{
+      border-color: #9ca3af;
+    }
+    
+    .close {    
+        float: right;
+        font-size:x-large;
+        cursor: pointer;
+
+    }
+
+    .btn-pop{
+        background: rgb(0, 0, 170);
+        color: white;
+        margin-top: 12px;
+        padding: 6px 10px;
+        margin-bottom: 12px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        
+    }
+
+    .btn-simpan {
+        background: rgb(0, 0, 170);
+        color: white;    
+        margin-top: 10px;
+        border: none;
+        border-radius: 5px;
+        padding: 6px 15px;
+        cursor: pointer;
+
+    }
+    
+
+    select{
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+    appearance: none;
+    
+    }
+
+    select:focus{
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+    }
+
+    select:hover{
+    border-color: #9ca3af;
+    }
+
+    table {
+        overflow: auto;
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th{
+        background:  #c9c9c9;
+        
+       }
+
+       th, td {
+          border:  1px solid #ddd;
+          padding: 10px;
+          text-align: center;
+       } 
+    
+       .edit {
+        background: #00a746;
+        color: white;
+        border: none;
+        padding: 4px 10px;
+        border-radius: 5px;
+        cursor: pointer;
+       }
+
+       .hapus {
+        background: #e00202;
+        color: white;
+        border: none;
+        padding: 4px 8px;
+        border-radius: 5px;
+        cursor: pointer;
+       }
+       
+       .search {
+        margin-left: 230px;
+        max-width: 990px;
+        padding: 5px 12px;
+        margin-bottom: 15px;
+        cursor: pointer;
+       }
